@@ -1,7 +1,7 @@
 <div align="center"
 
  <p align="center">
-<img src="wpnz divider.png" width="1000">
+<img src="https://github.com/VampiricSorrow/VampiricSorrow/blob/953a9342798f08270b1ddfb566533836e65a6c7c/wpnz%20divider.png" width="1000">
 </p>
 
  <p align="center">
