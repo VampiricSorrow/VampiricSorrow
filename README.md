@@ -34,3 +34,7 @@
  <p align="center">
 <img src="doyoulikemyswordsword.png" width="700">
 </p>
+
+ <p align="center">
+<img src="wpnz banner.png" width="850">
+</p>
