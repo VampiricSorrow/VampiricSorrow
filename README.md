@@ -4,9 +4,13 @@
 <img src="https://github.com/VampiricSorrow/VampiricSorrow/blob/953a9342798f08270b1ddfb566533836e65a6c7c/wpnz%20divider.png" width="1000">
 </p>
 
+<img align="left" width="200" src="image link thing">
+
  <p align="center">
 <img src="wpnz png.png" width="700">
 </p>
+
+<img align="left" width="200" src="image link thing">
 
 <img src="meoww.png" width="600">
 </p
