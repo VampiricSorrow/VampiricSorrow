@@ -8,7 +8,7 @@
 <img src="wpnz png.png" width="700">
 </p>
 
-<img src="https://github.com/VampiricSorrow/VampiricSorrow/blob/7f74399f303fe6c98a22dbe8e5fbee7685f111d1/httpsmeow.png" width="600">
+<img src="meoww.png" width="600">
 </p
 <br>
 
