@@ -18,7 +18,10 @@
 
 
 
-wip
+<details>
+<summary> $\texttt{\color{#ABB1C5FF} lul}$</summary>
+
+</details>
 
 <img align="left" width="200" src="https://github.com/VampiricSorrow/VampiricSorrow/blob/a72e7b87c4e9fe002b9dcd65241ada45459e0dc3/moww.png">
 
