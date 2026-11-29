@@ -24,3 +24,5 @@ wip
 
 
 [VICGENT](https://github.com/VICGENT) - the puzzles to my wpnz!! SLASH PLATONIC.
+
+[Pixelbrickz](https://github.com/Pixelbrickz) - the Toomp to my wpnz!
