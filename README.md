@@ -20,4 +20,4 @@
 
 wip
 
-<img align="left" width="200" src="https://github.com/VampiricSorrow/VampiricSorrow/blob/64f352a4be8f8ec0c093d370791fb81c3a08f985/cutie.png">
+<img align="left" width="200" src="https://github.com/VampiricSorrow/VampiricSorrow/blob/a72e7b87c4e9fe002b9dcd65241ada45459e0dc3/moww.png">
