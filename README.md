@@ -26,3 +26,8 @@ wip
 [VICGENT](https://github.com/VICGENT) - $\texttt{\color{#ABB1C5FF} the katie to my wpnz!!}$ $\texttt{\color{#7E7F99FF} SLASH PLATONIC.}$
 
 [Pixelbrickz](https://github.com/Pixelbrickz) - $\texttt{\color{#ABB1C5FF} the Toomp to my wpnz!}$ $\texttt{\color{#7E7F99FF} SLASH PLATONIC.}$
+
+
+ <p align="center">
+<img src="doyoulikemyswordsword.png" width="700">
+</p>
