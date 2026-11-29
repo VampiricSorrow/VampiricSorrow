@@ -23,6 +23,6 @@ wip
 <img align="left" width="200" src="https://github.com/VampiricSorrow/VampiricSorrow/blob/a72e7b87c4e9fe002b9dcd65241ada45459e0dc3/moww.png">
 
 
-[VICGENT](https://github.com/VICGENT) - $\texttt{\color{#888C8F} the katie to my wpnz!!}$ $\texttt{\color{#817E84} SLASH PLATONIC.}$
+[VICGENT](https://github.com/VICGENT) - $\texttt{\color{#ABB1C5FF} the katie to my wpnz!!}$ $\texttt{\color{#817E84} SLASH PLATONIC.}$
 
-[Pixelbrickz](https://github.com/Pixelbrickz) - $\texttt{\color{#888C8F} the Toomp to my wpnz!}$ $\texttt{\color{#817E84} SLASH PLATONIC.}$
+[Pixelbrickz](https://github.com/Pixelbrickz) - $\texttt{\color{#ABB1C5FF} the Toomp to my wpnz!}$ $\texttt{\color{#817E84} SLASH PLATONIC.}$
