@@ -5,9 +5,9 @@
 </p>
 
 
-<img align="left" width="200" src="image link thing">
+<img align="left" width="200" src="https://github.com/VampiricSorrow/VampiricSorrow/blob/64f352a4be8f8ec0c093d370791fb81c3a08f985/cutie.png">
 
-<img align="left" width="200" src="image link thing">
+<img align="right" width="200" src="image link thing">
 
  <p align="center">
 <img src="wpnz png.png" width="700">
