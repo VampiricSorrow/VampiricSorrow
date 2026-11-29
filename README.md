@@ -36,5 +36,5 @@
 </p>
 
  <p align="center">
-<img src="wpnz banner.png" width="850">
+<img src="wpnz banner.png" width="700">
 </p>
