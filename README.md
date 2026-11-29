@@ -4,14 +4,15 @@
 <img src="https://github.com/VampiricSorrow/VampiricSorrow/blob/953a9342798f08270b1ddfb566533836e65a6c7c/wpnz%20divider.png" width="1000">
 </p>
 
-<img align="left" width="200" src="image link thing">
+<img align="left" width="100" src="https://github.com/VampiricSorrow/VampiricSorrow/blob/409e4bd1046fb1ba2895b9459ceac32ad6d28b17/sparkler.webp">
 
  <p align="center">
 <img src="wpnz png.png" width="700">
 </p>
 
-<img align="left" width="200" src="image link thing">
-
+<img align="right" width="100" src="https://github.com/VampiricSorrow/VampiricSorrow/blob/409e4bd1046fb1ba2895b9459ceac32ad6d28b17/sparkler.webp">
+<br> <br> <Br>
+<br> 
 <img src="meoww.png" width="600">
 </p
 <br>
