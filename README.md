@@ -23,19 +23,19 @@
 
 
 <details>
-<summary> $\texttt{\color{#ABB1C5FF}important}$</summary>
+<summary> $\texttt{\color{#ABB1C5FF}calling all yams}$</summary>
 
 $\texttt{\color{#ABB1C5FF} if i make you feel uncomfortable, please tell me honestly.}$
 
-$\texttt{\color{#ABB1C5FF}i dislike it whenever someone interacts with me in rp, please ask before int. but you can w2j!}$
+$\texttt{\color{#ABB1C5FF} im a WPNZ fictionkin! but yes doubles can int}$
 
 $\texttt{\color{#ABB1C5FF}c+h is completely fine!}$
 
-$\texttt{\color{#ABB1C5FF}i can get annoyed easily most of the time, iwc unless my name says so.}$
+$\texttt{\color{#ABB1C5FF} fndms: calling all villains, dw, wolfwalkers, mandela catalougue nd spookymonth! }$
 
-$\texttt{\color{#ABB1C5FF} ask for inspo for my pt skins or github layout. i do not tolerate copycats.}$
+$\texttt{\color{#ABB1C5FF}im always offtab, w2j if you want me to see your msgs !!}$
 
-$\texttt{\color{#ABB1C5FF} i am always busy, dont expect me to be online all the time.}$
+$\texttt{\color{#ABB1C5FF} if you support anything thats problematic media sorry not sorry but you GOTTA go}$
 
 </details>
 
