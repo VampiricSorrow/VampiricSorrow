@@ -23,7 +23,18 @@
 
 
 <details>
-<summary> $\texttt{\color{#ABB1C5FF} lul}$</summary>
+<summary> $\texttt{\color{#ABB1C5FF}important}$</summary>
+
+$\texttt{\color{#ABB1C5FF} if i make you feel uncomfortable, please tell me honestly.}$
+
+$\texttt{\color{#ABB1C5FF}i dislike it whenever someone interacts with me in rp, please ask before int. but you can w2j!}$
+
+$\texttt{\color{#ABB1C5FF}c+h is completely fine!}$
+
+$\texttt{\color{#ABB1C5FF}i can be annoyed most of the time, iwc unless my name says so.}$
+
+$\texttt{\color{#ABB1C5FF} ask for inspo for my pt skins, github layout. i do not tolerate copycats.}$
+
 
 </details>
 
