@@ -31,10 +31,11 @@ $\texttt{\color{#ABB1C5FF}i dislike it whenever someone interacts with me in rp,
 
 $\texttt{\color{#ABB1C5FF}c+h is completely fine!}$
 
-$\texttt{\color{#ABB1C5FF}i can be annoyed most of the time, iwc unless my name says so.}$
+$\texttt{\color{#ABB1C5FF}i can get annoyed easily most of the time, iwc unless my name says so.}$
 
 $\texttt{\color{#ABB1C5FF} ask for inspo for my pt skins or github layout. i do not tolerate copycats.}$
 
+$\texttt{\color{#ABB1C5FF} i am always busy, dont expect me to be online all the time.}$
 
 </details>
 
